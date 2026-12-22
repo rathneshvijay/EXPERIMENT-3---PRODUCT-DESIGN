@@ -1,28 +1,27 @@
 # EXPERIMENT-3---PRODUCT-DESIGN
-## AIM : 
+## AIM :
 
-TO DISIGN THE GIVEN PRODUCT IN 3D ENVIRONMENT 
+TO DESIGN THE GIVEN PRODUCT IN 3D ENVIRONMENT
 
 ## CIRCUIT DIAGRAM
+<img width="1371" height="947" alt="WhatsApp Image 2026-12-19 at 10 38 54 AM" src="https://github.com/user-attachments/assets/0c829a06-037f-4d68-adf9-06351e8ab3c5" />
 
-<img width="877" height="613" alt="Screenshot 2026-12-19 103256" src="https://github.com/user-attachments/assets/4e857280-75b0-4eae-a706-c12c21055677" />
+## PROCEDURE 
+1. Open CATIA 3DEXPERIENCE and select the Part Design application.
+2. Create a new part and select the XY plane to start the sketch.
+3. Draw the main base profile using the given dimensions of 203 mm width and 190 mm length.
+4. Use the Pad command to create the base with the required thickness.
+5. Create the upper rectangular portion with dimensions 60 mm × 50 mm using Sketcher.
+6. Use the Pad command to create the raised rectangular portion.
+7. Draw three rectangular profiles on the front face according to the given dimensions.
+8. Use the Pocket command to create three through holes.
+9. Create the required side cut-outs using the Sketcher and Pocket commands.
+10. Add the rectangular frame structure on the upper portion using Pad and Pocket commands.
+11. Maintain the specified dimensions, including 142.5 mm, 63 mm, 30.25 mm and 20 mm.
+12. Check all dimensions and ensure that the three holes and rectangular openings are properly created.
+13. Save the completed 3D model.
+## OUTPUT
+<img width="1600" height="856" alt="WhatsApp Image 2026-12-22 at 18 01 15" src="https://github.com/user-attachments/assets/aae264d4-2fed-4395-af2a-e9118b82fdea" />
 
-## Procedure
-1. Open CATIA 3DEXPERIENCE and select the Assembly Design application.
-2. Create a new assembly and insert the Equipment component (Item 1) as the main base part.
-3. Fix the Equipment component using the Fix constraint.
-4. Insert two Shell 1 components (Item 2) and position them on the equipment using suitable assembly constraints.
-5. Insert one Shell 2 component (Item 3) and align it with the equipment.
-6. Insert four Connector 1 components (Item 4) and place them in the respective positions.
-7. Insert four Connector 2 components (Item 5) and assemble them with the connectors.
-8. Insert four Backshell components (Item 6) and attach them to the respective connector assemblies.
-9. Apply suitable Coincidence, Contact and Offset constraints to position all components correctly.
-10. Check the alignment and positioning of all components according to the given assembly drawing.
-11. Verify that all components are properly assembled without interference.
-12. Save the completed assembly.
-## Output
-
-<img width="1600" height="899" alt="WhatsApp Image 2026-12-12 at 16 04 11" src="https://github.com/user-attachments/assets/f3a1deee-4658-415a-bdf7-c3ec44ce47ca" />
-
-## Result
-Thus, the Electrical Components Assembly was successfully created in CATIA 3DEXPERIENCE using the Assembly Design workbench and suitable assembly constraints according to the given drawing.
+## RESULT 
+Thus, the 3 Pin Wire Connector was successfully modelled in CATIA 3DEXPERIENCE using Sketcher, Pad and Pocket commands according to the given engineering drawing.
